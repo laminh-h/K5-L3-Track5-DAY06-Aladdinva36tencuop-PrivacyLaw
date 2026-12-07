@@ -15,27 +15,18 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 | 3 | | | | |
 | 4 | | | | |
 
-## Chọn mảng phụ trách · nhóm 4 người
+## Chọn một gói việc · nhóm 4 người
 
-Mỗi thành viên chọn một mảng chính, ghi tên GitHub vào cột phụ trách. DPIA là phần chung: mỗi người nhận thêm một phần để cả nhóm cùng hoàn thiện và rà soát.
+Mỗi thành viên chọn **một gói** và ghi tên GitHub vào cột phụ trách; mỗi gói có một người phụ trách chính. Phần DPIA đã được chia bên trong các gói, nên không cần đăng ký lần hai. Mỗi người chịu trách nhiệm hoàn thiện đầu ra trong gói của mình; cả nhóm cùng rà soát và thống nhất bản cuối.
 
-| Mảng | Việc và file đầu ra | Người phụ trách (GitHub) |
+| Gói | Việc và file đầu ra | Người phụ trách (GitHub) |
 |---|---|---|
-| Cơ sở pháp lý và đồng ý | Phân tích 8 hoạt động và 4 màn hình; `ngay-06/co-so-phap-ly.csv`, `ngay-06/dong-y.csv` | |
-| Yêu cầu của chủ thể | Lập bản đồ hệ thống/mục đích, rà lineage và các yêu cầu; `ngay-06/ban-do-muc-dich.csv`, phần liên quan trong `ngay-06/lab-6.md` | |
-| Khái quát dữ liệu | Thử quy tắc khái quát, kiểm tra k/l và ghi nhận kết quả; `ngay-06/khai-quat.json`, phần liên quan trong `ngay-06/lab-6.md` | |
-| Điều phối, rà soát và capstone | Theo dõi checklist, tổng hợp phần DPIA và capstone; không tự làm thay các phần phân tích của thành viên khác | |
+| Cơ sở pháp lý và đồng ý | Phân tích 8 hoạt động và 4 màn hình; `ngay-06/co-so-phap-ly.csv`, `ngay-06/dong-y.csv`. Đóng góp DPIA: mục đích và cơ sở; `ngay-06/muc-dich.csv` | |
+| Yêu cầu của chủ thể và luồng dữ liệu | Lập bản đồ hệ thống/mục đích, rà lineage và yêu cầu; `ngay-06/ban-do-muc-dich.csv`. Đóng góp DPIA: luồng và chuyển dữ liệu; `ngay-06/luong-du-lieu.csv`, mục 4 của `ngay-06/dpia.md` | |
+| Khái quát và tính cần thiết | Thử quy tắc k/l; `ngay-06/khai-quat.json`. Đóng góp DPIA: rà tính cần thiết, trường thu thừa và phương án ít xâm phạm hơn; mục 3 của `ngay-06/dpia.md` | |
+| Rủi ro và hoàn thiện DPIA | Lập rủi ro/biện pháp; `ngay-06/rui-ro.csv`. Đóng góp DPIA: rà quyền, kết luận, điều kiện và chữ ký; mục 5–6 của `ngay-06/dpia.md` | |
 
-### Chia phần DPIA để cùng làm
-
-| Phần | Việc chính | Người phụ trách (GitHub) |
-|---|---|---|
-| Luồng dữ liệu | Rà các mũi tên, trường dữ liệu, nơi nhận và chuyển dữ liệu; `ngay-06/luong-du-lieu.csv` | |
-| Mục đích và cần thiết | Rà từng mục đích, cơ sở, trường cần và phần cần thiết; `ngay-06/muc-dich.csv`, mục 3–5 của `ngay-06/dpia.md` | |
-| Rủi ro và biện pháp | Ghi rủi ro, điểm trước/sau, biện pháp và owner; `ngay-06/rui-ro.csv` | |
-| Quyền, kết luận và tích hợp | Rà quyền, hạn, phần kết luận/chữ ký và đối chiếu toàn bộ bài; `ngay-06/dpia.md`, `ngay-06/lab-6.md` | |
-
-Các mảng trên là phân công công việc, không phải kết luận pháp lý. Nhóm cùng kiểm chứng bằng chứng và thống nhất nội dung trước khi nộp.
+Mọi người cùng cập nhật kết quả vào `ngay-06/lab-6.md`, kiểm chứng bằng chứng và rà soát các file trước khi nộp. Capstone là phần nhóm: cùng chọn tính năng, mỗi người đóng góp theo gói đã nhận và cùng duyệt bản cuối. Phân công này không định trước kết luận pháp lý hay kết luận DPIA.
 
 ## Vai trong ba chu trình và Lab 6
 
