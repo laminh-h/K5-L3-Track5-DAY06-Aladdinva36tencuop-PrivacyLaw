@@ -10,7 +10,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
+| 1 | laminh-h | | | Cơ sở pháp lý và đồng ý: `co-so-phap-ly.csv`, `dong-y.csv`; DPIA: `muc-dich.csv`; mục Chu trình 1 trong `lab-6.md` |
 | 2 | | | | |
 | 3 | | | | |
 | 4 | | | | |
@@ -21,7 +21,7 @@ Mỗi thành viên chọn **một gói** và ghi tên GitHub vào cột phụ tr
 
 | Gói | Việc và file đầu ra | Người phụ trách (GitHub) |
 |---|---|---|
-| Cơ sở pháp lý và đồng ý | Phân tích 8 hoạt động và 4 màn hình; `ngay-06/co-so-phap-ly.csv`, `ngay-06/dong-y.csv`. Đóng góp DPIA: mục đích và cơ sở; `ngay-06/muc-dich.csv` | |
+| Cơ sở pháp lý và đồng ý | Phân tích 8 hoạt động và 4 màn hình; `ngay-06/co-so-phap-ly.csv`, `ngay-06/dong-y.csv`. Đóng góp DPIA: mục đích và cơ sở; `ngay-06/muc-dich.csv` | laminh-h |
 | Yêu cầu của chủ thể và luồng dữ liệu | Lập bản đồ hệ thống/mục đích, rà lineage và yêu cầu; `ngay-06/ban-do-muc-dich.csv`. Đóng góp DPIA: luồng và chuyển dữ liệu; `ngay-06/luong-du-lieu.csv`, mục 4 của `ngay-06/dpia.md` | |
 | Khái quát và tính cần thiết | Thử quy tắc k/l; `ngay-06/khai-quat.json`. Đóng góp DPIA: rà tính cần thiết, trường thu thừa và phương án ít xâm phạm hơn; mục 3 của `ngay-06/dpia.md` | |
 | Rủi ro và hoàn thiện DPIA | Lập rủi ro/biện pháp; `ngay-06/rui-ro.csv`. Đóng góp DPIA: rà quyền, kết luận, điều kiện và chữ ký; mục 5–6 của `ngay-06/dpia.md` | |
@@ -48,3 +48,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm:
 - Điều học được:
+
+### @laminh-h
+
+- Việc đã làm: phân tích cơ sở pháp lý cho 8 hoạt động H1–H8 (`co-so-phap-ly.csv`), chấm 4 màn hình đồng ý A–D theo năm điều kiện (`dong-y.csv`), tách 6 mục đích của FaceCheck/SafeScore cho DPIA (`muc-dich.csv`) và soạn câu hỏi gửi Pháp chế về H5 (Điều 7 khoản 6).
+- Điều học được: một giao diện có nút đồng ý và nút từ chối chưa đủ để chứng minh sự đồng ý hợp lệ; phải xem hậu quả thực tế khi người dùng từ chối, như màn hình C khiến tài xế không nhận được cuốc nào nên đồng ý không tự nguyện.
