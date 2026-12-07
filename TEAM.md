@@ -53,3 +53,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: phân tích cơ sở pháp lý cho 8 hoạt động H1–H8 (`co-so-phap-ly.csv`), chấm 4 màn hình đồng ý A–D theo năm điều kiện (`dong-y.csv`), tách 6 mục đích của FaceCheck/SafeScore cho DPIA (`muc-dich.csv`) và soạn câu hỏi gửi Pháp chế về H5 (Điều 7 khoản 6).
 - Điều học được: một giao diện có nút đồng ý và nút từ chối chưa đủ để chứng minh sự đồng ý hợp lệ; phải xem hậu quả thực tế khi người dùng từ chối, như màn hình C khiến tài xế không nhận được cuốc nào nên đồng ý không tự nguyện.
+
+### @Thuydesign
+
+- Việc đã làm: lập 10 rủi ro cho tài xế kèm biện pháp, owner và điểm sau biện pháp (`rui-ro.csv`); viết mục 1, 2, 5, 6 của `dpia.md` và đưa ra kết luận DUNG kèm điều kiện trình lại.
+- Điều học được: DPIA được phép kết luận dừng; khi mọi mục đích chưa có cơ sở pháp lý thì biện pháp kỹ thuật tốt đến đâu cũng không thay được căn cứ, và rủi ro còn lại phải ghi theo biện pháp đã thật sự làm.
