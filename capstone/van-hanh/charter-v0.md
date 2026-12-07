@@ -54,7 +54,16 @@
 
 ## Bảo vệ dữ liệu cá nhân
 
-Điền ở Ngày 6.
+- Cơ sở pháp lý cho ba hoạt động xử lý chính của CaseCo, theo Luật 91/2025 (Điều 9 hoặc Điều 19):
+  - Cung cấp dịch vụ vận chuyển: `THOA_THUAN` (Điều 19) – xử lý dữ liệu cần thiết để thực hiện chuyến đi mà khách hàng đã đặt.
+  - Quảng cáo, tiếp thị: `DONG_Y` (Điều 9) – cần sự đồng ý tự nguyện, rõ ràng và riêng cho mục đích quảng cáo.
+  - Xác minh danh tính và đánh giá an toàn tài xế (FaceCheck, SafeScore): `KHONG_CO` theo DPIA Lab 6 (`ngay-06/muc-dich.csv`, P1–P2) – không dùng được `DONG_Y` vì màn hình C khiến tài xế mất cơ hội nhận chuyến nếu từ chối, nên đồng ý không tự nguyện; chưa xác định được căn cứ khác. Đã gửi Pháp chế hỏi thỏa thuận với tài xế có quy định riêng về xác minh danh tính không; chưa có căn cứ thì chưa triển khai.
+- Cách xin, lưu bằng chứng và cho rút lại sự đồng ý (theo từng mục đích, không mặc định): CaseCo thiết kế màn hình xin đồng ý theo mẫu B: lựa chọn đồng ý được để trống mặc định, không bắt buộc khách hàng phải đồng ý để tiếp tục sử dụng dịch vụ. Mỗi mục đích xử lý có lựa chọn riêng, nêu rõ loại dữ liệu, mục đích sử dụng, đơn vị xử lý và quyền của khách hàng. Khi khách hàng chủ động tích chọn, hệ thống lưu mã khách hàng, mục đích đồng ý, nội dung và phiên bản thông báo, thời điểm đồng ý và trạng thái lựa chọn. Khách hàng có thể rút lại đồng ý ngay trong ứng dụng bằng thao tác dễ tìm, tương đương với thao tác đồng ý. Khi nhận yêu cầu rút, CaseCo cập nhật trạng thái, ngừng xử lý dữ liệu cho mục đích tương ứng và ghi nhận thời điểm thực hiện (Luật 91/2025, Điều 9; Điều 10 về rút lại sự đồng ý).
+- Quy trình yêu cầu của chủ thể: kênh nhận, cách xác minh, owner chịu hạn, thời hạn theo Nghị định 356 Điều 5: <link ngay-06/ban-do-muc-dich.csv>
+- Danh sách các chặng chuyển dữ liệu ra nước ngoài và tình trạng hồ sơ đánh giá: <...>
+- DPIA đã làm, kết luận, rủi ro còn lại và người ký: <link ngay-06/dpia.md>
+- Kỹ thuật tăng cường quyền riêng tư cho dữ liệu chia sẻ, công bố (k, l, ngưỡng gộp tối thiểu): <link ngay-06/khai-quat.json>
+- Nhân sự bảo vệ dữ liệu cá nhân và người nhận báo cáo vi phạm: <...>
 
 > Thay dòng "Điền ở Ngày 6." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
 >

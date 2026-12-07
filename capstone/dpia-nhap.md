@@ -6,7 +6,7 @@
 
 ## 1 · Mô tả
 
-- Tính năng: … · Bên kiểm soát: … · Bên xử lý, bên thứ ba: …
+- Tính năng: Tệp đối tượng quảng cáo · Bên kiểm soát: … · Bên xử lý, bên thứ ba: …
 
 ## 2 · Luồng dữ liệu
 
@@ -18,7 +18,11 @@
 
 | Mục đích | Cơ sở (Điều 9 hay Điều 19) | Trường cần |
 |---|---|---|
-| … | … | … |
+| Phân nhóm khách hàng theo nhu cầu và mức độ sử dụng dịch vụ để xác định đối tượng quảng cáo | `DONG_Y` (Luật 91/2025, Điều 9) | khach_id; lich_su_chuyen; vi_tri → tạo phan_khuc |
+| Gửi thông tin khuyến mãi, ưu đãi và chương trình tiếp thị đến khách hàng | `DONG_Y` (Luật 91/2025, Điều 9) | khach_id; so_dien_thoai; phan_khuc; trang_thai_dong_y_quang_cao* |
+| Đo lường hiệu quả chiến dịch quảng cáo qua lượt tiếp cận, lượt nhấp và lượt sử dụng ưu đãi | `DONG_Y` (Luật 91/2025, Điều 9) | khach_id; ma_chien_dich*; luot_nhap*; luot_su_dung_uu_dai* |
+
+> Ghi chú: tên trường lấy theo `du-lieu/he-thong.csv` (hệ thống `kho_phan_tich`, `cong_cu_sms`, `danh_sach_quang_cao`). Trường có dấu * chưa có trong danh sách hệ thống, cần đối chiếu catalog Ngày 3 của nhóm. `lich_su_chuyen` chỉ được dùng cho quảng cáo khi có đồng ý riêng và đã thông báo rõ mục đích này.
 
 ## 4 · Cần thiết
 
