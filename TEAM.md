@@ -1,6 +1,6 @@
 # TEAM · Track 5 · Day 06
 
-- **Tên nhóm**
+- **Tên nhóm:** Aladdin và 36 tên cướp
 - **Lớp**
 - **Nhóm đọc chéo DPIA của chúng tôi**
 
@@ -11,9 +11,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
 | 1 | laminh-h | | | Cơ sở pháp lý và đồng ý: `co-so-phap-ly.csv`, `dong-y.csv`; DPIA: `muc-dich.csv`; mục Chu trình 1 trong `lab-6.md` |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
+| 2 | dihnhuonq130104 | | | Yêu cầu của chủ thể và luồng dữ liệu: `ban-do-muc-dich.csv`, `luong-du-lieu.csv`, mục 4 `dpia.md`; mục Chu trình 2 trong `lab-6.md`; capstone: luồng dữ liệu, mục quy trình yêu cầu và chuyển ra nước ngoài của Charter |
+| 3 | nghongsan | | | Khái quát và tính cần thiết: `khai-quat.json`, mục 3 `dpia.md`; mục Chu trình 3 trong `lab-6.md`; capstone: mục cần thiết, mục kỹ thuật tăng cường quyền riêng tư của Charter |
+| 4 | Thuydesign | | | Rủi ro và hoàn thiện DPIA: `rui-ro.csv`, mục 1, 2, 5, 6 `dpia.md`; mục Lab 6 trong `lab-6.md`; capstone: rủi ro, kết luận, mục DPIA và nhân sự bảo vệ dữ liệu của Charter |
 
 ## Chọn một gói việc · nhóm 4 người
 
@@ -22,9 +22,9 @@ Mỗi thành viên chọn **một gói** và ghi tên GitHub vào cột phụ tr
 | Gói | Việc và file đầu ra | Người phụ trách (GitHub) |
 |---|---|---|
 | Cơ sở pháp lý và đồng ý | Phân tích 8 hoạt động và 4 màn hình; `ngay-06/co-so-phap-ly.csv`, `ngay-06/dong-y.csv`. Đóng góp DPIA: mục đích và cơ sở; `ngay-06/muc-dich.csv` | laminh-h |
-| Yêu cầu của chủ thể và luồng dữ liệu | Lập bản đồ hệ thống/mục đích, rà lineage và yêu cầu; `ngay-06/ban-do-muc-dich.csv`. Đóng góp DPIA: luồng và chuyển dữ liệu; `ngay-06/luong-du-lieu.csv`, mục 4 của `ngay-06/dpia.md` | |
-| Khái quát và tính cần thiết | Thử quy tắc k/l; `ngay-06/khai-quat.json`. Đóng góp DPIA: rà tính cần thiết, trường thu thừa và phương án ít xâm phạm hơn; mục 3 của `ngay-06/dpia.md` | |
-| Rủi ro và hoàn thiện DPIA | Lập rủi ro/biện pháp; `ngay-06/rui-ro.csv`. Đóng góp DPIA: rà quyền, kết luận, điều kiện và chữ ký; mục 5–6 của `ngay-06/dpia.md` | |
+| Yêu cầu của chủ thể và luồng dữ liệu | Lập bản đồ hệ thống/mục đích, rà lineage và yêu cầu; `ngay-06/ban-do-muc-dich.csv`. Đóng góp DPIA: luồng và chuyển dữ liệu; `ngay-06/luong-du-lieu.csv`, mục 4 của `ngay-06/dpia.md` | dihnhuonq130104 |
+| Khái quát và tính cần thiết | Thử quy tắc k/l; `ngay-06/khai-quat.json`. Đóng góp DPIA: rà tính cần thiết, trường thu thừa và phương án ít xâm phạm hơn; mục 3 của `ngay-06/dpia.md` | nghongsan |
+| Rủi ro và hoàn thiện DPIA | Lập rủi ro/biện pháp; `ngay-06/rui-ro.csv`. Đóng góp DPIA: rà quyền, kết luận, điều kiện và chữ ký; mục 5–6 của `ngay-06/dpia.md` | Thuydesign |
 
 Mọi người cùng cập nhật kết quả vào `ngay-06/lab-6.md`, kiểm chứng bằng chứng và rà soát các file trước khi nộp. Capstone là phần nhóm: cùng chọn tính năng, mỗi người đóng góp theo gói đã nhận và cùng duyệt bản cuối. Phân công này không định trước kết luận pháp lý hay kết luận DPIA.
 
@@ -35,19 +35,19 @@ Với nhóm bốn người, thành viên thứ tư hỗ trợ kiểm chứng b�
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · cơ sở pháp lý | | | |
-| Chu trình 2 · yêu cầu của chủ thể | | | |
-| Chu trình 3 · k-ẩn danh | | | |
-| Lab 6 | | | |
+| Chu trình 1 · cơ sở pháp lý | laminh-h | dihnhuonq130104 | nghongsan (hỗ trợ: Thuydesign) |
+| Chu trình 2 · yêu cầu của chủ thể | dihnhuonq130104 | nghongsan | Thuydesign (hỗ trợ: laminh-h) |
+| Chu trình 3 · k-ẩn danh | nghongsan | Thuydesign | laminh-h (hỗ trợ: dihnhuonq130104) |
+| Lab 6 | Thuydesign | laminh-h | dihnhuonq130104 (hỗ trợ: nghongsan) |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @dihnhuonq130104
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: lập bản đồ mục đích cho 9 hệ thống và thêm `file_excel_doi_tac` mà lineage cho thấy (`ban-do-muc-dich.csv`), chạy `kiem_yeu_cau.py` cho 8 yêu cầu, vẽ 11 mũi tên luồng dữ liệu FaceCheck/SafeScore (`luong-du-lieu.csv`) và viết mục 4 (chuyển ra nước ngoài) của `dpia.md`.
+- Điều học được: yêu cầu xóa phải chạm tới mọi bản sao, kể cả bản sao lưu ở nước ngoài và file Excel một nhân viên tự gửi đi; danh sách hệ thống chính thức không đủ, phải lần theo lineage. Làm đúng hạn thực hiện nhưng phản hồi trễ (Y02) vẫn là vi phạm.
 
 ### @laminh-h
 
