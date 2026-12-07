@@ -10,10 +10,10 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | laminh-h | | | Cơ sở pháp lý và đồng ý: `co-so-phap-ly.csv`, `dong-y.csv`; DPIA: `muc-dich.csv`; mục Chu trình 1 trong `lab-6.md` |
-| 2 | dihnhuonq130104 | | | Yêu cầu của chủ thể và luồng dữ liệu: `ban-do-muc-dich.csv`, `luong-du-lieu.csv`, mục 4 `dpia.md`; mục Chu trình 2 trong `lab-6.md`; capstone: luồng dữ liệu, mục quy trình yêu cầu và chuyển ra nước ngoài của Charter |
-| 3 | nghongsan | | | Khái quát và tính cần thiết: `khai-quat.json`, mục 3 `dpia.md`; mục Chu trình 3 trong `lab-6.md`; capstone: mục cần thiết, mục kỹ thuật tăng cường quyền riêng tư của Charter |
-| 4 | Thuydesign | | | Rủi ro và hoàn thiện DPIA: `rui-ro.csv`, mục 1, 2, 5, 6 `dpia.md`; mục Lab 6 trong `lab-6.md`; capstone: rủi ro, kết luận, mục DPIA và nhân sự bảo vệ dữ liệu của Charter |
+| 1 | laminh-h | Hoàng Lam Minh | 2A202603566 | Cơ sở pháp lý và đồng ý: `co-so-phap-ly.csv`, `dong-y.csv`; DPIA: `muc-dich.csv`; mục Chu trình 1 trong `lab-6.md` |
+| 2 | dihnhuonq130104 | Đinh Thị Hường | 2A202603569 | Yêu cầu của chủ thể và luồng dữ liệu: `ban-do-muc-dich.csv`, `luong-du-lieu.csv`, mục 4 `dpia.md`; mục Chu trình 2 trong `lab-6.md`; capstone: luồng dữ liệu, mục quy trình yêu cầu và chuyển ra nước ngoài của Charter |
+| 3 | nghongsan | Nguyễn Thị Hồng San | 2A202603513 | Khái quát và tính cần thiết: `khai-quat.json`, mục 3 `dpia.md`; mục Chu trình 3 trong `lab-6.md`; capstone: mục cần thiết, mục kỹ thuật tăng cường quyền riêng tư của Charter |
+| 4 | Thuydesign | Nguyễn Thị Thanh Thúy | 2A202603523 | Rủi ro và hoàn thiện DPIA: `rui-ro.csv`, mục 1, 2, 5, 6 `dpia.md`; mục Lab 6 trong `lab-6.md`; capstone: rủi ro, kết luận, mục DPIA và nhân sự bảo vệ dữ liệu của Charter |
 
 ## Chọn một gói việc · nhóm 4 người
 
@@ -58,3 +58,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: lập 10 rủi ro cho tài xế kèm biện pháp, owner và điểm sau biện pháp (`rui-ro.csv`); viết mục 1, 2, 5, 6 của `dpia.md` và đưa ra kết luận DUNG kèm điều kiện trình lại.
 - Điều học được: DPIA được phép kết luận dừng; khi mọi mục đích chưa có cơ sở pháp lý thì biện pháp kỹ thuật tốt đến đâu cũng không thay được căn cứ, và rủi ro còn lại phải ghi theo biện pháp đã thật sự làm.
+
+### @nghongsan
+
+- Việc đã làm: thử các quy tắc khái quát trong `khai-quat.json` để bảng 12 dòng đạt k = 3 và tập 300 chuyến đạt k = 5, l = 2 (bỏ 2% số dòng); viết mục 3 (cần thiết và cân xứng) của `dpia.md`.
+- Điều học được: đạt k-ẩn danh chưa có nghĩa là an toàn: nhóm 30–39 · Quận 3 · Nữ có đủ 3 người nhưng cả 3 cùng đi Bệnh viện Ung bướu, nên vẫn lộ thông tin nhạy cảm; cần thêm l-đa dạng.
