@@ -33,3 +33,8 @@
 - Câu hỏi nhóm muốn gửi Pháp chế: (H5) Việc CaseCo bán lịch sử chuyến đi của khách hàng cho công ty bảo hiểm để họ định giá phí bảo hiểm xe có thuộc hành vi mua, bán dữ liệu cá nhân bị nghiêm cấm theo Điều 7 khoản 6 Luật 91/2025/QH15 không? Ngoại lệ "trừ trường hợp luật có quy định khác" được áp dụng trong những trường hợp nào? Sự đồng ý của khách hàng có được xem là căn cứ ngoại lệ cho hành vi mua bán này không?
 
 **Kết luận:** …
+
+## Nguồn AI (theo RULES.md)
+
+- @laminh-h (gói Cơ sở pháp lý và đồng ý, capstone mục 3 và hai ý đầu mục "Bảo vệ dữ liệu cá nhân" của Charter): dùng trợ lý AI Claude để giải thích quy trình và các mã hợp lệ, gõ nội dung vào `co-so-phap-ly.csv`, `dong-y.csv`, `muc-dich.csv`, `lab-6.md`, `capstone/`, chạy `kiem_co_so.py`, `kiem_dong_y.py`, `kiem_dpia.py`, `labkit` và góp ý bằng câu hỏi. Kết luận pháp lý (ket_luan, co_so, nguyen_tac, chấm năm điều kiện, mục đích DPIA) do thành viên tự quyết.
+- Trích dẫn Luật 91/2025 Điều 7 khoản 6 (H5): trợ lý AI tìm qua nguồn thứ cấp hethongphapluat.com, chưa đối chiếu văn bản gốc; cần giảng viên/Pháp chế xác nhận.
